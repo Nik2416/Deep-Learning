@@ -1,6 +1,4 @@
-# Deep-Learning
-
-# 🧠 100 Days of Deep Learning
+#🧠 100 Days of Deep Learning
 
 Welcome to my **100 Days of Deep Learning Challenge!** 🚀
 
